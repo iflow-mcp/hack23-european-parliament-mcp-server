@@ -1,12 +1,12 @@
 {
-  "name": "european-parliament-mcp-server",
+  "name": "@iflow-mcp/hack23-european-parliament-mcp-server",
   "version": "1.1.7",
   "description": "Model Context Protocol server for European Parliament open data",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "european-parliament-mcp-server": "dist/index.js"
+    "iflow-mcp-hack23-european-parliament-mcp-server": "dist/index.js"
   },
   "scripts": {
     "dev": "tsx watch src/index.ts",
